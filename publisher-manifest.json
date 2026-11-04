@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "48dde48731adf78e5a89e539",
+  "owner": "ghc336199",
+  "repo": "page-b7606a78bde8649a7d3feeb0",
+  "title": "X",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b7606a78bde8649a7d3feeb0",
+      "a": "X",
+      "b": "",
+      "entity": "X",
+      "brand": "X",
+      "separator": "",
+      "path": "index.html",
+      "hash": "45b05b60ab8058834a491ee2e43fc921a37ab474d887f22e0760109190f07692",
+      "content": {
+        "keyword1": "X",
+        "keyword2": "",
+        "primary_entity": "X",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "X机场官网页面，整理X机场套餐价格、月付与年付方案、设备数与流量权益说明，并附机场客户端订阅导入方式与常见问题解答，帮你快速上手X。",
+          "AI_DESCRIPTION": "X机场官网页面，整理X机场套餐价格、月付与年付方案、设备数与流量权益说明，并附机场客户端订阅导入方式与常见问题解答，帮你快速上手X。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root{--cream:#F6F0E4;--cream-2:#EFE6D3;--brick:#A63B2A;--brick-deep:#7E2B1E;--brick-soft:#C9705E;--ink:#241A14;--line:#241A14}\n*{box-sizing:border-box;margin:0;padding:0}\nhtml{}\nbody{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.75}\na{color:var(--brick);text-decoration:none;border-bottom:2px solid var(--brick-soft)}\na:hover{background:var(--cream-2)}\n\n.sidebar{position:fixed;top:0;left:0;bottom:0;width:220px;border-right:3px solid var(--line);background:var(--cream-2);padding:28px 20px;display:flex;flex-direction:column;gap:6px;z-index:10}\n.sidebar .logo{font-size:40px;font-weight:900;line-height:1;color:var(--brick);letter-spacing:-1px;border:none;display:block;margin-bottom:18px}\n.sidebar .logo:hover{background:none}\n.sidebar .cap{font-size:11px;letter-spacing:3px;color:var(--brick-deep);text-transform:uppercase;margin-bottom:14px;font-weight:700}\n.sidebar a.navlink{display:block;padding:8px 10px;font-size:14px;font-weight:600;color:var(--ink);border:none;border-left:4px solid transparent}\n.sidebar a.navlink:hover{background:var(--cream);border-left-color:var(--brick);color:var(--brick-deep)}\n.sidebar .foot{margin-top:auto;font-size:12px;color:#7a6a5c;line-height:1.6}\n.main-wrap{margin-left:220px}\nmain{display:block}\n\n.hero{border-bottom:3px solid var(--line)}\n.band-1{background:var(--cream);padding:56px 6vw 22px}\n.brand-tag{display:inline-block;border:3px solid var(--ink);padding:3px 14px;font-size:12px;font-weight:800;letter-spacing:4px;background:var(--cream)}\nh1{font-size:clamp(64px,14vw,170px);font-weight:900;line-height:.95;letter-spacing:-4px;color:var(--brick);margin-top:18px}\n.band-1 .sub{margin-top:10px;font-size:clamp(15px,2vw,19px);max-width:640px;font-weight:600}\n.band-2{background:var(--brick);color:var(--cream);padding:20px 6vw;border-top:3px solid var(--line)}\n.band-2 p{font-size:15px;max-width:720px}\n.band-2 strong{color:#FFE8C2}\n.band-3{background:var(--brick-deep);color:var(--cream-2);padding:16px 6vw;display:flex;flex-wrap:wrap;gap:10px 36px;border-top:3px solid var(--line)}\n.band-3 span{font-size:13px;letter-spacing:1px}\n.band-3 b{color:#FFD9A0}\n\nsection{padding:64px 6vw;border-bottom:3px solid var(--line)}\nsection:nth-of-type(even){background:var(--cream-2)}\nh2{font-size:clamp(24px,4vw,36px);font-weight:900;margin-bottom:8px;letter-spacing:-1px}\nh2 .num{color:var(--brick);font-size:.6em;vertical-align:super;margin-right:8px}\n.h2-sub{font-size:14px;color:#7a6a5c;margin-bottom:30px;max-width:620px}\n\n.plan{border:3px solid var(--line);background:var(--cream);margin-bottom:0}\n.plan + .plan{margin-top:28px}\n.plan-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;padding:18px 22px;border-bottom:3px solid var(--line)}\n.plan-head h3{font-size:22px;font-weight:900}\n.plan-head .price{margin-left:auto;font-size:26px;font-weight:900;color:var(--brick)}\n.plan.featured{background:#FDF6E7;box-shadow:8px 8px 0 var(--brick)}\n.plan.featured .plan-head{background:var(--brick);color:var(--cream)}\n.plan.featured .plan-head .price{color:#FFD9A0}\n.badge{display:inline-block;border:2px solid currentColor;font-size:11px;font-weight:800;padding:1px 10px;letter-spacing:2px}\n.plan-body{padding:20px 22px}\n.annual{display:inline-block;border:2px dashed var(--brick);padding:2px 12px;font-size:13px;font-weight:700;color:var(--brick-deep);background:var(--cream-2);margin-bottom:16px}\n.plan.featured .annual{background:#F3E3C0}\n.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 28px;list-style:none}\n.feat-grid li{padding-left:22px;position:relative;font-size:14.5px}\n.feat-grid li::before{content:\"\";position:absolute;left:0;top:9px;width:10px;height:10px;background:var(--brick)}\n.plan-note{margin-top:14px;font-size:12.5px;color:#7a6a5c}\n\n.steps{counter-reset:step;list-style:none}\n.steps li{counter-increment:step;border:3px solid var(--line);background:var(--cream);padding:18px 20px 18px 74px;margin-bottom:16px;position:relative}\n.steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:30px;font-weight:900;color:var(--brick)}\n.steps li h3{font-size:16px;font-weight:800;margin-bottom:4px}\n.steps li p{font-size:14px}\n\n.client-box{border:3px solid var(--line);background:var(--cream);padding:22px}\n.client-box + .client-box{margin-top:20px}\n.client-box h3{font-size:18px;font-weight:900;margin-bottom:6px}\n.client-box h3 em{font-style:normal;font-size:11px;border:2px solid var(--brick);color:var(--brick);padding:1px 8px;margin-left:10px;vertical-align:middle;letter-spacing:1px}\n.client-box p{font-size:14px}\n\n.faq-list{list-style:none;counter-reset:faq}\n.faq-list>li{counter-increment:faq;border:3px solid var(--line);background:var(--cream);padding:18px 20px 18px 76px;margin-bottom:16px;position:relative}\n.faq-list>li::before{content:\"Q\" counter(faq);position:absolute;left:14px;top:16px;font-size:22px;font-weight:900;color:var(--cream);background:var(--brick);padding:2px 8px;line-height:1.2}\n.faq-list .q{font-size:16px;font-weight:800;display:block;margin-bottom:6px}\n.faq-list .a{font-size:14px}\n\n.note{border:3px dashed var(--brick);background:var(--cream);padding:16px 20px;font-size:13px;color:var(--brick-deep)}\nfooter{padding:36px 6vw 60px;background:var(--ink);color:var(--cream-2);font-size:12.5px}\nfooter b{color:#FFD9A0}\n\n@media (max-width:860px){\n  .sidebar{position:static;width:auto;bottom:auto;flex-direction:row;align-items:center;flex-wrap:wrap;border-right:none;border-bottom:3px solid var(--line);padding:14px 5vw;gap:4px}\n  .sidebar .logo{font-size:28px;margin:0 14px 0 0}\n  .sidebar .cap,.sidebar .foot{display:none}\n  .sidebar a.navlink{border-left:none;border:2px solid var(--ink);padding:2px 10px;margin:3px 4px 3px 0;font-size:13px}\n  .sidebar a.navlink:hover{border-color:var(--brick)}\n  .main-wrap{margin-left:0}\n  section{padding:44px 5vw}\n  .plan-head .price{margin-left:0;width:100%}\n  .steps li,.faq-list>li{padding-left:20px;padding-top:56px}\n  .steps li::before{top:14px;transform:none}\n  .faq-list>li::before{position:static;display:inline-block;margin-bottom:8px}\n}\n</style><nav class=\"sidebar\" aria-label=\"页面目录\">\n  <a class=\"logo\" href=\"#top\">X</a>\n  <div class=\"cap\">目录 INDEX</div>\n  <a class=\"navlink\" href=\"#plans\">套餐价格</a>\n  <a class=\"navlink\" href=\"#usage\">使用说明</a>\n  <a class=\"navlink\" href=\"#clients\">客户端</a>\n  <a class=\"navlink\" href=\"#faq\">常见问题</a>\n  <a class=\"navlink\" href=\"#notes\">选购建议</a>\n  <div class=\"foot\">X 机场信息页<br>内容仅供参考</div>\n</nav>\n\n<div class=\"main-wrap\" id=\"top\">\n<main>\n\n<header class=\"hero\">\n  <div class=\"band-1\">\n    <span class=\"brand-tag\">X · AIRPORT</span>\n    <h1>X</h1>\n    <p class=\"sub\">一个名字短到只剩一个字母的机场。页面这一份，把 X 的套餐、价格、客户端和使用方法一次性给你摆清楚，慢慢看，不着急。</p>\n  </div>\n  <div class=\"band-2\">\n    <p>先说重点：<strong>三档套餐，月付 15 元起</strong>，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台。想省钱就看年付，想省心就挑带优先支持的那档。下面每一条都写得明明白白，咱们一步一步来。</p>\n  </div>\n  <div class=\"band-3\">\n    <span>月付 <b>¥15 / ¥35 / ¥85</b></span>\n    <span>年付 <b>¥150 / ¥350 / ¥850</b></span>\n    <span>设备数 <b>3 / 5 / 20 台</b></span>\n    <span>页面导航 <b>见左侧目录</b></span>\n  </div>\n</header>\n\n<section id=\"plans\">\n  <h2><span class=\"num\">01</span>套餐与价格</h2>\n  <p class=\"h2-sub\">三档方案从上到下排开，每一档的权益都完整展开，不用点来点去。价格和权益以这里列出的为准，下单前再核对一遍就好。</p>\n\n  <article class=\"plan\">\n    <div class=\"plan-head\">\n      <h3>基础版</h3>\n      <span class=\"price\">¥15/月</span>\n    </div>\n    <div class=\"plan-body\">\n      <span class=\"annual\">按年付仅需 ¥150/年</span>\n      <ul class=\"feat-grid\">\n        <li>每月 100GB 极速流量</li>\n        <li>支持 3 台设备同时在线</li>\n        <li>解锁基础流媒体</li>\n        <li>普通线路节点池</li>\n      </ul>\n      <p class=\"plan-note\">适合刚上手的朋友：日常浏览、轻度视频够用，先用一个月试试手感。</p>\n    </div>\n  </article>\n\n  <article class=\"plan featured\">\n    <div class=\"plan-head\">\n      <h3>旗舰版</h3>\n      <span class=\"badge\">推荐之选</span>\n      <span class=\"price\">¥35/月</span>\n    </div>\n    <div class=\"plan-body\">\n      <span class=\"annual\">按年付仅需 ¥350/年</span>\n      <ul class=\"feat-grid\">\n        <li>每月 300GB 极速流量</li>\n        <li>支持 5 台设备同时在线</li>\n        <li>全节点原生流媒体解锁</li>\n        <li>IPLC 专线游戏加速优化</li>\n        <li>7x24 优先工单支持</li>\n      </ul>\n      <p class=\"plan-note\">流量、设备数、节点质量和支持响应都往上走了一档，家用主力推荐这里。</p>\n    </div>\n  </article>\n\n  <article class=\"plan\">\n    <div class=\"plan-head\">\n      <h3>团队版</h3>\n      <span class=\"price\">¥85/月</span>\n    </div>\n    <div class=\"plan-body\">\n      <span class=\"annual\">按年付仅需 ¥850/年</span>\n      <ul class=\"feat-grid\">\n        <li>每月 1000GB 极速流量</li>\n        <li>支持 20 台设备同时在线</li>\n        <li>VIP 专属高带宽节点</li>\n        <li>支持企业定制路由</li>\n        <li>专属客户经理服务</li>\n      </ul>\n      <p class=\"plan-note\">多人共用、小团队或者设备一堆的玩家看这里，20 台同时在线管够。</p>\n    </div>\n  </article>\n</section>\n\n<section id=\"usage\">\n  <h2><span class=\"num\">02</span>使用说明</h2>\n  <p class=\"h2-sub\">从选套餐到正常上网，一共就四步。第一次配置多花五分钟，之后基本不用再管。</p>\n  <ol class=\"steps\">\n    <li>\n      <h3>挑一档合适的套餐</h3>\n      <p>按上面的流量和设备数对号入座：一个人轻度用选基础版，家里几台设备一起用选旗舰版，一群人共用直接上团队版。</p>\n    </li>\n    <li>\n      <h3>完成订阅开通</h3>\n      <p>开通后你会拿到属于自己的订阅信息，这是后面所有配置的钥匙，妥善保管，别随手发给别人。</p>\n    </li>\n    <li>\n      <h3>在客户端里导入订阅</h3>\n      <p>打开你惯用的客户端，找到「订阅 / 导入」相关的入口，把订阅信息填进去，然后手动更新一次订阅列表。</p>\n    </li>\n    <li>\n      <h3>选节点，连上就能用</h3>\n      <p>更新完成后会看到节点列表，挑一个延迟顺眼的连上。之后每次打开客户端，它会记住你的选择。</p>\n    </li>\n  </ol>\n</section>\n\n<section id=\"clients\">\n  <h2><span class=\"num\">03</span>客户端说明</h2>\n  <p class=\"h2-sub\">X 采用订阅导入的使用方式，不限定你必须用某一款软件。挑顺手的就行，配置思路都一样。</p>\n\n  <article class=\"client-box\">\n    <h3>通用订阅导入<em>推荐方式</em></h3>\n    <p>把你拿到的订阅信息导入任意一款支持订阅功能的常用客户端，更新列表即可同步全部节点。换设备、换软件时重复这一步就行，不用逐个手填节点。</p>\n  </article>\n\n  <article class=\"client-box\">\n    <h3>多设备与多平台</h3>\n    <p>基础版 3 台、旗舰版 5 台、团队版 20 台同时在线，手机、电脑可以一起挂着。具体客户端软件的获取与安装，以下发给你的使用说明为准，本页不提供下载链接。</p>\n  </article>\n\n  <article class=\"client-box\">\n    <h3>配置小提醒</h3>\n    <p>导入后如果节点列表是空的，先检查订阅是否更新成功；连上之后建议打开网页测一下是否生效，再开始正式使用。遇到问题可以走工单渠道咨询。</p>\n  </article>\n</section>\n\n<section id=\"faq\">\n  <h2><span class=\"num\">04</span>常见问题</h2>\n  <p class=\"h2-sub\">大家问得最多的几件事，按编号排好了，找到你的问题直接看答案。</p>\n  <ol class=\"faq-list\">\n    <li>\n      <strong class=\"q\">三档套餐到底该怎么选？</strong>\n      <p class=\"a\">看两个数就够了：流量和设备数。一个人每月 100GB 内够用就选基础版；家里几台设备一起用、想看流媒体和打游戏，旗舰版的 300GB 加 IPLC 专线更合适；三五个人共用或者设备特别多，直接团队版，20 台同时在线不用抢。</p>\n    </li>\n    <li>\n      <strong class=\"q\">月付和年付差多少？</strong>\n      <p class=\"a\">年付相当于付 10 个月用 12 个月：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。用得顺手、打算长期用的朋友选年付更划算；刚开始接触就先月付试水，随时换档不心疼。</p>\n    </li>\n    <li>\n      <strong class=\"q\">可以同时几台设备在线？</strong>\n      <p class=\"a\">基础版 3 台、旗舰版 5 台、团队版 20 台。这里的「同时在线」指的是同一时刻连接的数量，手机加电脑轮着用一般完全够，超了就断开一台再连。</p>\n    </li>\n    <li>\n      <strong class=\"q\">导入订阅后看不到节点怎么办？</strong>\n      <p class=\"a\">先手动更新一次订阅列表，还是空的就检查订阅信息是否填写完整、有没有多余的空格。确认无误后重启一次客户端再试，多数问题到这一步就解决了。</p>\n    </li>\n    <li>\n      <strong class=\"q\">想换套餐可以吗？</strong>\n      <p class=\"a\">可以按月重新选择档位，到期后切换即可。拿不准升到哪一档的话，先看自己上个月的流量消耗，再对照设备数选，基本不会错。</p>\n    </li>\n    <li>\n      <strong class=\"q\">遇到问题找谁？</strong>\n      <p class=\"a\">旗舰版带 7x24 优先工单支持，响应更快；团队版还有专属客户经理。基础版的朋友也走工单渠道，描述清楚问题和所在套餐，处理起来更顺。</p>\n    </li>\n  </ol>\n</section>\n\n<section id=\"notes\">\n  <h2><span class=\"num\">05</span>几句实在话</h2>\n  <p class=\"note\">本页是关于 X 机场的介绍页面，用于整理套餐、价格与使用说明，方便你比较和上手；页面中的权益与价格信息可能随服务调整而变化，开通前请以实际下发的内容为准。文中未涉及的信息（如具体节点地区、退款政策等）请直接通过服务内的支持渠道确认，别听小道消息。</p>\n</section>\n\n</main>\n\n<footer>\n  <p><b>X</b> ｜ 套套价格 · 客户端 · 使用说明 一页看完。</p>\n  <p>本页为信息整理页面，不代表已获品牌方授权，也不提供任何下载或交易入口。理性消费，按需选择。</p>\n</footer>\n</div>",
+          "hash": "3af748bbb0268a6fba8ab1a77ba08fa387cd5eabdb7c9b250354bc41cb949965",
+          "seo": {
+            "title": "X官网｜X机场套餐、客户端与使用说明",
+            "keywords": "X,X官网,X机场,X机场官网,机场套餐,机场客户端,机场使用说明",
+            "description": "X机场官网页面，整理X机场套餐价格、月付与年付方案、设备数与流量权益说明，并附机场客户端订阅导入方式与常见问题解答，帮你快速上手X。"
+          },
+          "provider": "deepseek",
+          "model": "glm-5.3",
+          "design": {
+            "no": "511",
+            "hero": "8 全宽色带分层堆叠",
+            "palette": "2 米白配砖红",
+            "nav": "2 左侧竖排目录",
+            "card": "2 粗描边直角",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "2 亲切的朋友式口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "95105205.cn",
+    "host": "p-4e745b3f3e.95105205.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "dbbf853683d8a4135ee7b1ee014dba869ac7a672944768ca96491cb5bec9170e",
+    "sitemap.xml": "3cebe5d52bbb2eb19277bfc0dfa4946259e65b0bc0af6a7119f8e01791af1c3c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "748b94be2f6330ee0612f247e37bdf6c6d0620b972efb517cb31419bd4b6251f",
+    "robots.txt": "ae76c5e5473ef15fe990810cd8757257b6c67467e3a83ab423fa2cac44d6c79a",
+    "e2dd001a96772806a6b5401a461500b9.txt": "c34243c5f6e003c355c22eb83d3ff82e614170752eafdf684d244d0eb08546ed"
+  },
+  "revision": "be5c8088842d965ac060a27a50fc1c956d2ed8444c2f6c5039235a4e0aefb4a1"
+}
